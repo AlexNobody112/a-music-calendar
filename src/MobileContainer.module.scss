@@ -1,0 +1,71 @@
+.mobileContainer {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+    max-width: 480px; /* Simulate a mobile device width */
+    margin: 0 auto;
+    border: 1px solid #444;
+    box-shadow: 0 4px 6px rgb(0 0 0 / 60%);
+    background-color: #1c1c1c; /* Dark background */
+    color: #fff; /* Light text */
+}
+
+.mobileHeader {
+    background: #000; /* Festive red to gold */
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgb(0 0 0 / 50%);
+}
+
+.mobileContent {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1rem;
+    background: linear-gradient(to bottom, #131313, #0b0b0b); /* Subtle gradient */
+    color: #d3d3d3;
+}
+
+.mobileFooter {
+    background: #000; /* Festive dark green */
+    color: #fff; /* Mint green text */
+    padding: 0.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 1px solid #701b1b; /* Gold border */
+}
+
+/* Festive Button */
+button {
+    background-color: #e63946; /* Christmas red */
+    color: #fff;
+    border: 2px solid linear-gradient(176deg, #f43f5e, #6b1b28); /* Gold border */
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: #f77f00; /* Gold on hover */
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(1);
+}
+
+/* Add some holiday sparkle */
+.mobileHeader::after {
+    content: "🎄✨";
+    margin-left: 10px;
+}
+
+.mobileFooter::after {
+    content: "❄️🎅";
+    margin-left: 5px;
+}

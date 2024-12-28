@@ -1,0 +1,93 @@
+:root {
+    --primary-color: #1e3a8a; /* Dark blue */
+    --secondary-color: #701b1b; /* Bright red */
+    --accent-color: #461010; /* Gold */
+    --background-color: #f4f4f4; /* Light background */
+    --text-color-light: #fff; /* Light text */
+    --text-color-dark: #1e293b; /* Dark text */
+}
+
+.cardGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Always 3 cards per row */
+    gap: 16px; /* Space between cards */
+    padding: 16px;
+}
+
+.card {
+    position: relative;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgb(0 0 0 / 10%);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    color: var(--text-color-light); /* White text for dark images */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #1e293b;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    background: linear-gradient(5deg, #0e1014 20%, rgb(14 16 20 / 0%) 92.5%);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 12px rgb(0 0 0 / 20%);
+}
+
+.cardContent {
+    padding: 16px;
+    text-align: center;
+    width: 100%;
+    z-index: 2;
+}
+
+.cardContent h2 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+    z-index: 2;
+}
+
+.cardContent button {
+    background: var(--secondary-color); /* Bright red button */
+    color: var(--text-color-light); /* White text */
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+    z-index: 2;
+}
+
+.cardContent button:hover {
+    background-color: var(--accent-color); /* Gold on hover */
+}
+
+/* For reference, we keep the button styles here */
+.cardContent a {
+    background: var(--secondary-color); /* Bright red */
+    color: var(--text-color-light); /* White text */
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-decoration: none; /* Remove underline from the link */
+    transition: background-color 0.3s ease;
+    z-index: 2;
+}
+
+.cardContent a:hover {
+    background-color: var(--accent-color); /* Gold on hover */
+    z-index: 2;
+}
