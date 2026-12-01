@@ -15,12 +15,15 @@ export default (env: BuildEnv) => {
   const mode = env.mode || 'development';
   const isDev = mode === 'development';
   const port = env.port || 3100;
+  const basePath = (process.env.PAGES_BASE_PATH || '').replace(/^\/+|\/+$/g, '');
+  const publicPath = basePath ? `/${basePath}/` : '/';
 
   const config: webpack.Configuration = buildWebpackConfig({
     mode,
     paths,
     isDev,
     port,
+    publicPath,
   });
 
   return config;

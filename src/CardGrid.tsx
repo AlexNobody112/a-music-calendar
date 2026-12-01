@@ -3,7 +3,7 @@
 /* eslint-disable jsx-a11y/click-events-have-key-events */
 /* eslint-disable max-len */
 import React from 'react';
-import { LinkStatus } from 'App';
+import { LinkStatus } from 'AppDepr';
 import styles from './CardGrid.module.scss';
 import A from './newYear.webp';
 

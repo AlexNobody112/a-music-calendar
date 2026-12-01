@@ -17,4 +17,5 @@ export interface BuildOptions {
   paths: BuildPaths;
   port: number;
   isDev: boolean;
+  publicPath: string;
 }

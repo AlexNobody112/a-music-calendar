@@ -10,7 +10,9 @@
     "lint": "npx eslint . --ext .js,.jsx,.ts,.tsx",
     "lint:fix": "npx eslint . --ext .js,.jsx,.ts,.tsx --fix",
     "style:lint": "npx stylelint **/*.scss",
-    "style:lint:fix": "npx stylelint **/*.scss --fix"
+    "style:lint:fix": "npx stylelint **/*.scss --fix",
+    "orchestrate": "node _orchestrator/index.mjs",
+    "build:pages": "npm run build:prod && node config/scripts/prepareGithubPages.mjs"
   },
   "keywords": [],
   "author": "",
@@ -50,7 +52,7 @@
     "identity-obj-proxy": "^3.0.0",
     "mini-css-extract-plugin": "^2.5.3",
     "react-refresh": "^0.12.0",
-    "reg-cli": "^0.17.6",
+    "reg-cli": "^0.18.13",
     "regenerator-runtime": "^0.13.9",
     "sass": "^1.49.9",
     "sass-loader": "^12.6.0",
@@ -62,8 +64,8 @@
     "typescript": "^4.5.5",
     "webpack": "^5.69.1",
     "webpack-bundle-analyzer": "^4.9.0",
-    "webpack-cli": "^4.9.2",
-    "webpack-dev-server": "^4.7.4"
+    "webpack-cli": "5.1.4",
+    "webpack-dev-server": "^5.2.2"
   },
   "dependencies": {
     "antd": "^5.22.6",

@@ -2,3 +2,7 @@
 /build
 /.idea
 .env
+
+# Local agent tasks and generated reports
+/_orchestrator/runs/
+/_orchestrator/tasks/*.md

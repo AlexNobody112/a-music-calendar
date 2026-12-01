@@ -8,6 +8,7 @@ import CopyPlugin from "copy-webpack-plugin"
 export function buildPugins({
   paths,
   isDev,
+  publicPath,
 }: BuildOptions): webpack.WebpackPluginInstance[] {
   return [
     new HTMLWebpackPlugin({
@@ -20,6 +21,7 @@ export function buildPugins({
     }),
     new webpack.DefinePlugin({
       __IS_DEV__: JSON.stringify(isDev),
+      APP_BASE_PATH: JSON.stringify(publicPath),
     }),
   ];
 }

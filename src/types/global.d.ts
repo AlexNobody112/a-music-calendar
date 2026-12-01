@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 declare module '*.scss' {
   interface IClassNames {
     [className: string]: string;
@@ -18,3 +19,9 @@ declare module '*.svg' {
 }
 
 declare const __IS_DEV__: boolean;
+declare const APP_BASE_PATH: string;
+
+interface Window {
+  onSpotifyWebPlaybackSDKReady: () => void;
+  Spotify: any;
+}
